@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "239358732086",
+    "project_id": "flashcardapp-17670",
+    "storage_bucket": "flashcardapp-17670.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:239358732086:android:8cc074b43b59c69ff67597",
+        "android_client_info": {
+          "package_name": "com.example.flipit"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCqmW7xNS83mRszHebvh4jVFm1eU5uFpEI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
